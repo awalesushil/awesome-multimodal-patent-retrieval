@@ -363,7 +363,7 @@
 - title: 'AI-Generated Figures for Patent Applications: Requirements, Challenges, and a Domain-Specific Approach'
   authors:
   - Davie Chen
-  venue: Zenodo (CERN European Organization for Nuclear Research)
+  venue: Zenodo
   year: 2026
   category: image-retrieval
   url: https://doi.org/10.5281/zenodo.19271553
@@ -419,7 +419,7 @@
   authors:
   - Lia Shahnazaryan
   - Stefan Heindorf
-  venue: ACM International Conference on Information and Knowledge Management (CIKM)
+  venue: CIKM
   year: 2026
   category: datasets
   url: https://doi.org/10.1145/3799682.3839878
@@ -496,7 +496,7 @@
   - Sergey Alekseevich Fomenkov
   - Svetlana Kozina
   - Yaroslav Korobkin
-  venue: International Russian Smart Industry Conference (SmartIndustryCon)
+  venue: SmartIndustryCon
   year: 2025
   category: image-retrieval
   url: https://doi.org/10.1109/smartindustrycon65166.2025.10986219
@@ -541,7 +541,7 @@
   - Wei Liu
   - Jianglong Zhang
   - Lifang Yang
-  venue: International Conference on Graphics and Image Processing (ICGIP)
+  venue: ICGIP
   year: 2019
   category: figure-understanding
   url: https://doi.org/10.1117/12.2524360
@@ -599,7 +599,7 @@
   - Wenli Yang
   - Zhiyuan Zeng
   - Yujie Bai
-  venue: IEEE International Conference on Intelligent Computing and Intelligent Systems (ICIS)
+  venue: ICIS
   year: 2009
   category: image-retrieval
   url: https://doi.org/10.1109/icicisys.2009.5357668
@@ -712,7 +712,7 @@
   - Alla Grigorievna Kravets
   - Nikita Lebedev
   - Maxim Legenchenko
-  venue: International Conference on Information Technologies in Science, Management, Social Sphere and Medicine (ITSMSSM)
+  venue: ITSMSSM
   year: 2017
   category: datasets
   url: https://doi.org/10.2991/itsmssm-17.2017.59
@@ -734,7 +734,7 @@
   - Zhu Di
   - Xuemei Lei
   - Jie Yang
-  venue: International Conference on Computer Information Science and Application Technology (CISAT)
+  venue: CISAT
   year: 2024
   category: figure-understanding
   url: https://doi.org/10.1109/cisat62382.2024.10695273
@@ -962,7 +962,7 @@
   - Dmitriy M. Korobkin
   - Viktor Shcherbinin
   - Sergey Alekseevich Fomenkov
-  venue: International Russian Smart Industry Conference (SmartIndustryCon)
+  venue: SmartIndustryCon
   year: 2024
   category: chemical-structures
   url: https://doi.org/10.1109/smartindustrycon61328.2024.10515580
@@ -972,7 +972,7 @@
   authors:
   - Guangjun Gong
   - Mingrui Guo
-  venue: International Conference on Information Technology and Computer Application (ITCA)
+  venue: ITCA
   year: 2020
   category: figure-understanding
   url: https://doi.org/10.1109/itca52113.2020.00107
@@ -994,7 +994,7 @@
   authors:
   - Weimin Ni
   - Sun Huifen
-  venue: IEEE Conference on Telecommunications, Optics and Computer Science (TOCS)
+  venue: TOCS
   year: 2024
   category: tools
   url: https://doi.org/10.1117/12.3026172
@@ -1085,7 +1085,7 @@
   authors:
   - Shengnan Zhang
   - Kaiyao Qin
-  venue: Advances in intelligent systems research/Advances in Intelligent Systems Research
+  venue: Advances in intelligent systems research
   year: 2025
   category: vlms
   url: https://doi.org/10.2991/978-94-6463-958-2_10
@@ -1137,7 +1137,7 @@
   - Fei Wang
   - Jianjun Chen
   - Dongsheng Wang
-  venue: Computers, materials & continua/Computers, materials & continua (Print)
+  venue: Computers, materials & continua
   year: 2026
   category: figure-understanding
   url: https://doi.org/10.32604/cmc.2026.091006
@@ -1191,7 +1191,7 @@
   - X J Liu
   - Xiaolin Ma
   - Hailan Kuang
-  venue: International Conference on Artificial Intelligence and Industrial Technology Applications (AIITA)
+  venue: AIITA
   year: 2026
   category: vlms
   url: https://doi.org/10.1109/aiita69518.2026.11567263
@@ -1228,7 +1228,7 @@
   authors:
   - Fenghua Zhao
   - Yinhong Liu
-  venue: IEEE Conference on Telecommunications, Optics and Computer Science (TOCS)
+  venue: TOCS
   year: 2026
   category: multimodal-search
   url: https://doi.org/10.1117/12.3108453
@@ -1370,19 +1370,6 @@
   url: https://doi.org/10.1109/icdar.2019.00-41
   doi: 10.1109/icdar.2019.00-41
   added: '2026-11-15'
-- title: Comparing Optical Chemical Structure Recognition Tools
-  authors:
-  - Lutz Weber
-  - Aleksei Krasnov
-  - Shadrack J. Barnabas
-  - Timo Böhme
-  - Stephen Boyer
-  venue: ChemRxiv
-  year: 2023
-  category: chemical-structures
-  url: https://doi.org/10.26434/chemrxiv-2023-d6kmg
-  doi: 10.26434/chemrxiv-2023-d6kmg
-  added: '2026-11-15'
 - title: Comparing Software Tools for Optical Chemical Structure Recognition
   authors:
   - Lutz Weber
@@ -1390,11 +1377,11 @@
   - Shadrack J. Barnabas
   - Timo Böhme
   - Stephen Boyer
-  venue: ChemRxiv
+  venue: Digital Discovery
   year: 2024
   category: chemical-structures
-  url: https://doi.org/10.26434/chemrxiv-2023-d6kmg-v2
-  doi: 10.26434/chemrxiv-2023-d6kmg-v2
+  url: https://doi.org/10.1039/d3dd00228d
+  doi: 10.1039/d3dd00228d
   added: '2026-11-15'
 - title: Automated molecular structure segmentation from documents using ChemSAM
   authors:
@@ -1423,7 +1410,7 @@
   - M. Isabel Agea
   - Achim Zielesny
   - Christoph Steinbeck
-  venue: Zenodo (CERN European Organization for Nuclear Research)
+  venue: Zenodo
   year: 2023
   category: chemical-structures
   url: https://doi.org/10.5281/zenodo.8139327
@@ -1806,3 +1793,46 @@
   category: multimodal-search
   url: https://ceur-ws.org/Vol-2909/paper6.pdf
   added: '2026-11-23'
+- title: Deep Learning for Technical Document Classification
+  authors:
+  - Shuo Jiang
+  - Jie Hu
+  - Christopher L. Magee
+  - Jianxi Luo
+  venue: IEEE Trans. Engineering Management
+  year: 2022
+  category: figure-understanding
+  url: https://doi.org/10.1109/tem.2022.3152216
+  doi: 10.1109/tem.2022.3152216
+  added: '2026-12-04'
+- title: Content-based binary image retrieval using the adaptive hierarchical density histogram
+  authors:
+  - Panagiotis Sidiropoulos
+  - Stefanos Vrochidis
+  - Ioannis Yiannis Kompatsiaris
+  venue: Pattern Recognit.
+  year: 2010
+  category: image-retrieval
+  url: https://doi.org/10.1016/j.patcog.2010.09.014
+  doi: 10.1016/j.patcog.2010.09.014
+  added: '2026-12-04'
+- title: Indexing flower patent images using domain knowledge
+  authors:
+  - Mousumi Das
+  - Raghaven Manmatha
+  - Edward M. Riseman
+  venue: IEEE Intell. Syst.
+  year: 1999
+  category: image-retrieval
+  url: https://doi.org/10.1109/5254.796084
+  doi: 10.1109/5254.796084
+  added: '2026-12-04'
+- title: 'PATSEEK: Content Based Image Retrieval System for Patent Database'
+  authors:
+  - Avinash Tiwari
+  - Veena Bansal
+  venue: ICEB
+  year: 2004
+  category: image-retrieval
+  url: http://iitk.ac.in/ime/veena/papers/iceb.pdf
+  added: '2026-12-04'

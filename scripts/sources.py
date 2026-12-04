@@ -12,7 +12,9 @@ DBLP_SPARQL = "https://sparql.dblp.org/sparql"
 CEUR = "https://ceur-ws.org/"
 USER_AGENT = "awesome-multimodal-patent-retrieval (+https://github.com/awalesushil/awesome-multimodal-patent-retrieval)"
 BOT_BLOCKED = 403
-WORK_FIELDS = "id,doi,title,publication_year,authorships,primary_location,locations,abstract_inverted_index,type"
+WORK_FIELDS = (
+    "id,doi,title,publication_year,authorships,primary_location,locations,abstract_inverted_index,type,language"
+)
 
 OPENALEX_KEY = {"api_key": key} if (key := os.environ.get("OPENALEX_API_KEY")) else {}
 
@@ -46,6 +48,7 @@ class Work(BaseModel):
     title: str | None = None
     publication_year: int
     type: str | None = None
+    language: str | None = None
     authorships: list[Authorship]
     primary_location: Location | None = None
     locations: list[Location]
@@ -93,13 +96,22 @@ def get_json(url: str, params: dict[str, str]) -> object:
     return response.json()
 
 
-def link_problem(url: str) -> str | None:
-    try:
-        status = client.get(url).status_code
-    except httpx.TransportError as error:
-        return f"{url} unreachable ({type(error).__name__})"
+@dataclass(frozen=True, slots=True)
+class LinkProblem:
+    message: str
+    unreachable: bool
+
+
+def link_problem(url: str) -> LinkProblem | None:
+    for attempt in range(2):
+        try:
+            status = client.get(url).status_code
+            break
+        except httpx.TransportError as error:
+            if attempt == 1:
+                return LinkProblem(f"{url} unreachable ({type(error).__name__})", unreachable=True)
     if status >= 400 and status != BOT_BLOCKED:
-        return f"{url} returned HTTP {status}"
+        return LinkProblem(f"{url} returned HTTP {status}", unreachable=False)
     return None
 
 
@@ -147,8 +159,9 @@ def dblp_venue(doi: str | None, title: str) -> str | None:
     for match in matches:
         query = f"PREFIX dblp: <https://dblp.org/rdf/schema#> SELECT ?venue WHERE {{ ?paper {match} ; dblp:publishedIn ?venue . }}"
         bindings = SparqlResponse.model_validate(get_json(DBLP_SPARQL, {"query": query})).results.bindings
-        if bindings:
-            return short_venue(bindings[0].venue.value)
+        venues = sorted({short_venue(binding.venue.value) for binding in bindings}, key=lambda venue: venue == "arXiv")
+        if venues:
+            return venues[0]
     return None
 
 

@@ -35,10 +35,12 @@
 - concept based patent image retrieval
 - concept extraction from patent images based on recursive hybrid classification
 - concept oriented labelling of patent images based on random forests and proximity driven generation of synthetic data
+- content based binary image retrieval using the adaptive hierarchical density histogram
 - content based design patent image retrieval using structured features and multiple feature fusion
 - contextual local primitives for binary patent image retrieval
 - decimer v2 benchmark datasets
 - deep learning for patent image analysis
+- deep learning for technical document classification
 - deeppatent large scale patent drawing recognition and retrieval
 - deeppatent2 a large scale benchmarking corpus for technical drawing understanding
 - density refine patent image retrieval by density based region extraction and feature fusion
@@ -84,6 +86,7 @@
 - image search in patents a review
 - impact a large scale integrated multimodal patent analysis and creation dataset for design patents
 - impact of image enhancement on vision language models for line dominant mechanical drawing understanding
+- indexing flower patent images using domain knowledge
 - industry difference on patent drawing s capability for differentiating stock rates of return of chinese listed companies in non manufacturing industry sectors an explore into invention publication patents and utility model grant patents
 - integration of images into the patent retrieval process
 - intermediate domain alignment and morphology analogy for patent product image retrieval
@@ -133,6 +136,7 @@
 - patfig generating short and long captions for patent figures
 - patmamba grid aware vision mamba for compound patent figure segmentation
 - patmedia augmenting patent search with content based image retrieval
+- patseek content based image retrieval system for patent database
 - pdtw150k a dataset for patent drawing retrieval
 - predicting commercialization in renewable energy patents a hybrid multimodal framework integrating bert and electra embeddings with gradient boosting
 - proactive ai initiated video calling for general purpose human ai interaction a unified architecture for autonomous interaction need prediction communication initiation context continuous multimodal interaction and agentic task execution

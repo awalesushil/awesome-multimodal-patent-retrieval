@@ -71,6 +71,10 @@ METHOD = re.compile(
     r"dataset|benchmark|embedding\w*|similarity|matching|model\w*|transformer\w*|convolutional)\b",
     re.IGNORECASE,
 )
+OFF_TOPIC = re.compile(
+    r"\b(landscape (?:of|and)|bibliometric\w*|scientometric\w*|invalidation|reexamination)\b|\(\d{4}\s*[-\u2013]\s*\d{4}\)",
+    re.IGNORECASE,
+)
 CHEMICAL_STRUCTURE = re.compile(r"\b(chemical[- ]structures?|markush|molecul\w*)\b", re.IGNORECASE)
 MEDICAL = re.compile(
     r"\b(foramen|ductus|coronary|arter\w*|stents?|aneurysm|patients?|clinical|surg\w*|catheter\w*|cardi\w*)\b",
@@ -106,7 +110,9 @@ def in_scope(work: Work) -> bool:
     about_patents = bool(PATENT.search(title)) or len(PATENT.findall(work.abstract)) >= 2
     visual = bool(VISUAL.search(title)) or len(VISUAL.findall(work.abstract)) >= 2
     specific_title = any(pattern.search(title) for pattern in (PATENT, VISUAL, METHOD))
-    return about_patents and visual and specific_title and bool(METHOD.search(text)) and not MEDICAL.search(title)
+    english = work.language in (None, "en")
+    relevant = about_patents and visual and specific_title and bool(METHOD.search(text))
+    return english and relevant and not MEDICAL.search(title) and not OFF_TOPIC.search(title)
 
 
 def guess_category(title: str) -> Category:
@@ -124,13 +130,23 @@ def paper_url(work: Work) -> str | None:
     return work.primary_location.landing_page_url if work.primary_location else None
 
 
+def tidy_venue(venue: str) -> str:
+    first, _, second = venue.partition("/")
+    if second.lower().startswith(first.lower()):
+        venue = first
+    acronym = re.search(r"\(([A-Za-z]*[A-Z][A-Za-z]*[A-Z][A-Za-z0-9-]*)\)$", venue)
+    if acronym:
+        return acronym[1]
+    return "Zenodo" if venue.startswith("Zenodo") else venue
+
+
 def venue_of(work: Work, title: str) -> str:
     venue = dblp_venue(work.bare_doi, title)
     if venue:
         return venue
     source = work.primary_location.source if work.primary_location else None
     if source and source.display_name:
-        return source.display_name
+        return tidy_venue(source.display_name)
     return "arXiv" if work.arxiv_id else "Unknown venue"
 
 
@@ -139,7 +155,7 @@ def to_paper(work: Work, today: date) -> Paper | None:
     if url is None or not work.title:
         return None
     if not work.doi and (problem := link_problem(url)):
-        logger.info("skipping until its link works: %s", problem)
+        logger.info("skipping until its link works: %s", problem.message)
         return None
     title = clean_title(work.title)
     return Paper(
@@ -180,7 +196,7 @@ def venue_paper(found: VenuePaper, today: date) -> Paper | None:
     if not (VISUAL.search(title) or CHEMICAL_STRUCTURE.search(title)) or MEDICAL.search(title) or url is None:
         return None
     if not found.doi and (problem := link_problem(url)):
-        logger.info("skipping until its link works: %s", problem)
+        logger.info("skipping until its link works: %s", problem.message)
         return None
     clef_year = re.search(r"CLEF(\d{4})", url)
     return Paper(
@@ -230,17 +246,23 @@ def new_candidates(works: list[Work], seen: set[str]) -> dict[str, Work]:
 def summary(added: list[Paper]) -> str:
     if not added:
         return "No new candidates this week.\n"
-    categories = ", ".join(f"`{category}`" for category in CATEGORY_HEADINGS)
+    categories = [f"| `{slug}` | {heading} |" for slug, heading in CATEGORY_HEADINGS.items()]
     return "\n".join(
         [
             f"## {len(added)} new candidates",
             "",
-            (
-                "Untick papers to reject and edit the category in backticks where it is wrong, then merge. "
-                "The daily publish job applies this list; rejected papers are not suggested again."
-            ),
+            "**How to review:**",
             "",
-            f"Categories: {categories}",
+            "1. **Reject** a paper by clicking its box to untick it. Rejected papers are never suggested again.",
+            (
+                "2. **Fix a category**: open this description's `...` menu (top right), choose *Edit*, and replace "
+                "the word in backticks, e.g. `image-retrieval` with `vlms`."
+            ),
+            "3. **Save**, then **merge**. The daily publish job (08:00) adds the ticked papers to the list.",
+            "",
+            "| Category | README section |",
+            "| --- | --- |",
+            *categories,
             "",
             *map(checklist_item, added),
             "",
