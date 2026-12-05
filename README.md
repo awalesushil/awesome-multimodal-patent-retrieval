@@ -10,7 +10,7 @@ All papers are also available as a searchable table in [data/papers.csv](data/pa
 - [Patent Image Retrieval](#patent-image-retrieval) (67)
 - [Multimodal Prior-Art Search](#multimodal-prior-art-search) (12)
 - [Patent Figure Classification and Understanding](#patent-figure-classification-and-understanding) (34)
-- [Chemical Structures in Patents](#chemical-structures-in-patents) (17)
+- [Chemical Structures in Patents](#chemical-structures-in-patents) (18)
 - [Vision-Language Models for Patents](#vision-language-models-for-patents) (4)
 - [Datasets and Benchmarks](#datasets-and-benchmarks) (6)
 - [Tools and Demos](#tools-and-demos) (12)
@@ -199,14 +199,15 @@ All papers are also available as a searchable table in [data/papers.csv](data/pa
 | **Chemical Structure Recognition (CSR) System: Automatic Analysis of 2D Chemical Structures in Document Images**                    | Syed Saqib Bukhari, Zaryab Iftikhar, Andreas R. Dengel               | ICDAR                           | 2019 | [Paper](https://doi.org/10.1109/icdar.2019.00-41)                                                                                                |
 
 <details>
-<summary>Earlier work, before 2015 (4 papers)</summary>
+<summary>Earlier work, before 2015 (5 papers)</summary>
 
-| Title                                                                                             | Authors                                        | Venue                                              | Year | Links                                                 |
-| ------------------------------------------------------------------------------------------------- | ---------------------------------------------- | -------------------------------------------------- | ---- | ----------------------------------------------------- |
-| **Representation and Searching of Chemical-Structure Information in Patents**                     | John D. Holliday, Peter Willett                | Current Challenges in Patent Information Retrieval | 2011 | [Paper](https://doi.org/10.1007/978-3-642-19231-9_17) |
-| **Ground-truthed dataset of chemical structure images in Japanese published patent applications** | Koji Nakagawa, Akio Fujiyoshi, Masakazu Suzuki | Document Analysis Systems                          | 2010 | [Paper](https://doi.org/10.1145/1815330.1815389)      |
-| **Markush structure reconstruction**                                                              | Carina Haupt                                   | Fraunhofer-Publica (Fraunhofer-Gesellschaft)       | 2009 | [Paper](https://doi.org/10.24406/publica-fhg-278289)  |
-| **Towards in-house searching of Markush structures from patents**                                 | John M. Barnard, Penny Wright                  | World Patent Information                           | 2008 | [Paper](https://doi.org/10.1016/j.wpi.2008.09.012)    |
+| Title                                                                                             | Authors                                        | Venue                                                           | Year | Links                                                 |
+| ------------------------------------------------------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------- | ---- | ----------------------------------------------------- |
+| **Chemical patent information systems**                                                           | Geoff M. Downs, John M. Barnard                | Wiley Interdisciplinary Reviews Computational Molecular Science | 2011 | [Paper](https://doi.org/10.1002/wcms.41)              |
+| **Representation and Searching of Chemical-Structure Information in Patents**                     | John D. Holliday, Peter Willett                | Current Challenges in Patent Information Retrieval              | 2011 | [Paper](https://doi.org/10.1007/978-3-642-19231-9_17) |
+| **Ground-truthed dataset of chemical structure images in Japanese published patent applications** | Koji Nakagawa, Akio Fujiyoshi, Masakazu Suzuki | Document Analysis Systems                                       | 2010 | [Paper](https://doi.org/10.1145/1815330.1815389)      |
+| **Markush structure reconstruction**                                                              | Carina Haupt                                   | Fraunhofer-Publica (Fraunhofer-Gesellschaft)                    | 2009 | [Paper](https://doi.org/10.24406/publica-fhg-278289)  |
+| **Towards in-house searching of Markush structures from patents**                                 | John M. Barnard, Penny Wright                  | World Patent Information                                        | 2008 | [Paper](https://doi.org/10.1016/j.wpi.2008.09.012)    |
 
 </details>
 
