@@ -64,6 +64,7 @@
 - enhancing the efficiency of patent classification a multimodal classification approach for design patents
 - evaluating flowchart recognition for patent retrieval
 - evaluation of a visual tool for early patent infringement detection during design
+- evtol aircraft designs from patents a coded dataset
 - exploiting images for patent search
 - exploring artificial intelligence in patent analysis strategic potential and technological limitations
 - exploring intellectual property trends in smart cataloguing and classification
@@ -97,6 +98,7 @@
 - les savoirs traditionnels m dicinaux pill s par le droit des brevets is traditional medicine being plundered by patent law
 - markits an image to smiles parsing workflow for markush structures
 - markush structure reconstruction
+- markush structures and chemical patents
 - measuring patent similarity based on text mining and image recognition
 - mffpn an anchor free method for patent drawing object detection
 - mining and raw materials sector automated data extraction and contextualization for life cycle inventory lci and material flow analysis mfa across scientific articles patents and mining companies reports
@@ -142,8 +144,10 @@
 - proactive ai initiated video calling for general purpose human ai interaction a unified architecture for autonomous interaction need prediction communication initiation context continuous multimodal interaction and agentic task execution
 - proactive ai initiated voice calling and cross modal human ai interaction a unified architecture for autonomous telephone initiation predictive interaction need modeling continuous multimodal communication and general purpose agentic execution
 - pt2pr a benchmark for multimodal patent to product retrieval
+- q eye rfl a deterministic neuromorphic vision architecture and sub millisecond reflex loop in ros 2 via causal hyperbolic laplace resolvents
 - r groundbench a diagnostic benchmark for r group groundingin markush molecular editing
 - real data closes synthetic to real gap in optical chemical structure recognition
+- recent and current developments in handling markush structures from chemical patents
 - recognizing figure labels in patents
 - reconstruction of artifacts from digital image repositories
 - records of eli whitney s cotton gin patent
@@ -156,6 +160,7 @@
 - retrieval of design patent images based on mapreduce model
 - retrieval system for patent images
 - semantic views interactive hierarchical exploration for patent landscaping
+- surechembl a large scale chemically annotated patent document database
 - technology commercialization activation model using imagification of variables
 - tesla s fountain from idea to patent on the occasion of the 170th anniversary of the birth of nikola tesla
 - text detection in natural scenes and technical diagrams with convolutional feature learning and cascaded classification
