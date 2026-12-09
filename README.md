@@ -7,10 +7,10 @@ All papers are also available as a searchable table in [data/papers.csv](data/pa
 ## Contents
 
 - [Surveys](#surveys) (8)
-- [Patent Image Retrieval](#patent-image-retrieval) (67)
+- [Patent Image Retrieval](#patent-image-retrieval) (68)
 - [Multimodal Prior-Art Search](#multimodal-prior-art-search) (12)
 - [Patent Figure Classification and Understanding](#patent-figure-classification-and-understanding) (34)
-- [Chemical Structures in Patents](#chemical-structures-in-patents) (18)
+- [Chemical Structures in Patents](#chemical-structures-in-patents) (20)
 - [Vision-Language Models for Patents](#vision-language-models-for-patents) (4)
 - [Datasets and Benchmarks](#datasets-and-benchmarks) (6)
 - [Tools and Demos](#tools-and-demos) (12)
@@ -79,6 +79,7 @@ All papers are also available as a searchable table in [data/papers.csv](data/pa
 | **Binary Patent Image Retrieval Using the Hierarchical Oriented Gradient Histogram**                                                                                                                                                                | Hui Ni, Zhenhua Guo, Biqing Huang               | ICSS                                                                                      | 2015 | [Paper](https://doi.org/10.1109/icss.2015.12)                                                                                                                           |
 | **Design Patent Retrieval Based on Gabor Wavelet and LBP**                                                                                                                                                                                          | Qiuhuai Li et al.                               | Applied Mechanics and Materials                                                           | 2015 | [Paper](https://doi.org/10.4028/www.scientific.net/amm.743.503)                                                                                                         |
 | **Patent Image Retrieval Using SURF Direction histograms**                                                                                                                                                                                          | Juhee Yoo, Kyoung-Mi Lee                        | Journal of KIISE                                                                          | 2015 | [Paper](https://doi.org/10.5626/jok.2015.42.1.33)                                                                                                                       |
+| **SureChEMBL: a large-scale, chemically annotated patent document database**                                                                                                                                                                        | George Papadatos et al.                         | Nucleic Acids Res.                                                                        | 2015 | [Paper](https://doi.org/10.1093/nar/gkv1253)                                                                                                                            |
 
 <details>
 <summary>Earlier work, before 2015 (28 papers)</summary>
@@ -199,10 +200,12 @@ All papers are also available as a searchable table in [data/papers.csv](data/pa
 | **Chemical Structure Recognition (CSR) System: Automatic Analysis of 2D Chemical Structures in Document Images**                    | Syed Saqib Bukhari, Zaryab Iftikhar, Andreas R. Dengel               | ICDAR                           | 2019 | [Paper](https://doi.org/10.1109/icdar.2019.00-41)                                                                                                |
 
 <details>
-<summary>Earlier work, before 2015 (5 papers)</summary>
+<summary>Earlier work, before 2015 (7 papers)</summary>
 
 | Title                                                                                             | Authors                                        | Venue                                                           | Year | Links                                                 |
 | ------------------------------------------------------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------------- | ---- | ----------------------------------------------------- |
+| **Markush Structures and Chemical Patents**                                                       | David A. Cosgrove                              | Methods and principles in medicinal chemistry                   | 2013 | [Paper](https://doi.org/10.1002/9783527665143.ch02)   |
+| **Recent and current developments in handling Markush structures from chemical patents**          | John M. Barnard, Geoff M. Downs                | J. Cheminformatics                                              | 2012 | [Paper](https://doi.org/10.1186/1758-2946-4-s1-o18)   |
 | **Chemical patent information systems**                                                           | Geoff M. Downs, John M. Barnard                | Wiley Interdisciplinary Reviews Computational Molecular Science | 2011 | [Paper](https://doi.org/10.1002/wcms.41)              |
 | **Representation and Searching of Chemical-Structure Information in Patents**                     | John D. Holliday, Peter Willett                | Current Challenges in Patent Information Retrieval              | 2011 | [Paper](https://doi.org/10.1007/978-3-642-19231-9_17) |
 | **Ground-truthed dataset of chemical structure images in Japanese published patent applications** | Koji Nakagawa, Akio Fujiyoshi, Masakazu Suzuki | Document Analysis Systems                                       | 2010 | [Paper](https://doi.org/10.1145/1815330.1815389)      |

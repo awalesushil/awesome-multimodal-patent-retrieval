@@ -1846,3 +1846,42 @@
   url: https://doi.org/10.1002/wcms.41
   doi: 10.1002/wcms.41
   added: '2026-11-30'
+- title: 'SureChEMBL: a large-scale, chemically annotated patent document database'
+  authors:
+  - George Papadatos
+  - Mark Davies
+  - Nathan Dedman
+  - Jon K. Chambers
+  - Anna Gaulton
+  - James Siddle
+  - Richard Koks
+  - Sean A. Irvine
+  - Joe Pettersson
+  - Nicko Goncharoff
+  - Anne Hersey
+  - John P. Overington
+  venue: Nucleic Acids Res.
+  year: 2015
+  category: image-retrieval
+  url: https://doi.org/10.1093/nar/gkv1253
+  doi: 10.1093/nar/gkv1253
+  added: '2026-12-07'
+- title: Markush Structures and Chemical Patents
+  authors:
+  - David A. Cosgrove
+  venue: Methods and principles in medicinal chemistry
+  year: 2013
+  category: chemical-structures
+  url: https://doi.org/10.1002/9783527665143.ch02
+  doi: 10.1002/9783527665143.ch02
+  added: '2026-12-07'
+- title: Recent and current developments in handling Markush structures from chemical patents
+  authors:
+  - John M. Barnard
+  - Geoff M. Downs
+  venue: J. Cheminformatics
+  year: 2012
+  category: chemical-structures
+  url: https://doi.org/10.1186/1758-2946-4-s1-o18
+  doi: 10.1186/1758-2946-4-s1-o18
+  added: '2026-12-07'
