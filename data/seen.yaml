@@ -29,6 +29,7 @@
 - chemical structure recognition csr system automatic analysis of 2d chemical structures in document images
 - classification of visualization types and perspectives in patents
 - classifying patent images
+- clearpat ai curated full text uspto patent data 1790 1975
 - comparing optical chemical structure recognition tools
 - comparing sift and surf performance on patent drawings
 - comparing software tools for optical chemical structure recognition
@@ -90,6 +91,7 @@
 - indexing flower patent images using domain knowledge
 - industry difference on patent drawing s capability for differentiating stock rates of return of chinese listed companies in non manufacturing industry sectors an explore into invention publication patents and utility model grant patents
 - integration of images into the patent retrieval process
+- intelligent pharmaceutical patent search on a near term gate based quantum computer
 - intermediate domain alignment and morphology analogy for patent product image retrieval
 - large language model informed patent image retrieval
 - learning efficient representations for image based patent retrieval
