@@ -1885,3 +1885,27 @@
   url: https://doi.org/10.1186/1758-2946-4-s1-o18
   doi: 10.1186/1758-2946-4-s1-o18
   added: '2026-12-07'
+- title: 'CLEARPAT: AI-curated full-text USPTO patent data, 1790--1975'
+  authors:
+  - Sergio Petralia
+  - Thomas Kemeny
+  - Michael Storper
+  - Zenne Hellinga
+  - Marte Vroom
+  venue: Harvard Dataverse
+  year: 2026
+  category: image-retrieval
+  url: https://doi.org/10.7910/dvn/to8sji
+  doi: 10.7910/dvn/to8sji
+  added: '2026-12-14'
+- title: Intelligent pharmaceutical patent search on a near-term gate-based quantum computer
+  authors:
+  - Peihua Wang
+  - Jen‐Hao Chen
+  - Yufeng Jane Tseng
+  venue: Scientific Reports
+  year: 2022
+  category: image-retrieval
+  url: https://doi.org/10.1038/s41598-021-04031-y
+  doi: 10.1038/s41598-021-04031-y
+  added: '2026-12-14'
