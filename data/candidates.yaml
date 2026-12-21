@@ -1,1 +1,61 @@
-[]
+- title: AI-curated full historical USPTO patent information, 1790--1975
+  authors:
+  - Sergio Petralia
+  - Thomas Kemeny
+  - Michael Storper
+  - Zenne Hellinga
+  - Marte Vroom
+  venue: Harvard Dataverse
+  year: 2026
+  category: image-retrieval
+  url: https://doi.org/10.7910/dvn/to8sji
+  doi: 10.7910/dvn/to8sji
+  added: '2026-12-21'
+- title: Design Patent Prior-Art Retrieval Grounded in Examiner Citations
+  authors:
+  - Youjin Jung
+  - Noah Lee
+  - Hyun-seok Min
+  - Sungchul Choi
+  venue: arXiv
+  year: 2026
+  category: multimodal-search
+  url: https://doi.org/10.48550/arxiv.2612.18571
+  doi: 10.48550/arxiv.2612.18571
+  arxiv: '2612.18571'
+  added: '2026-12-21'
+- title: 'GASEO-Integrated Chemical Structure Search: A Unified Architecture for Molecular Structure Recognition, Cross-Database Chemical Information Retrieval, and Intent-Driven Dual-Channel Delivery'
+  authors:
+  - Jincheng Zhang
+  venue: Zenodo
+  year: 2026
+  category: chemical-structures
+  url: https://doi.org/10.5281/zenodo.25372458
+  doi: 10.5281/zenodo.25372458
+  added: '2026-12-21'
+- title: 'FlowQuery: AI-Assisted Visual Boolean Query Construction for Iterative Patent Search Development'
+  authors:
+  - Mark Harwood
+  - Ravindra Harige
+  venue: Zenodo
+  year: 2026
+  category: image-retrieval
+  url: https://doi.org/10.5281/zenodo.18232410
+  doi: 10.5281/zenodo.18232410
+  added: '2026-12-21'
+- title: 'Human Contribution, Machine Prior Art: Re-Drawing Patentability and Practice in the Generative Artificial Intelligence Age'
+  authors:
+  - Renato R. Maaliw
+  - Nona D. Nagares
+  - Jennifer Edytha J. Lagrazon
+  - Giehway R. Liwanag
+  - Mary Jane R. Villaverde
+  - Dan Mark C. Cabriga
+  - Donna Tolentino
+  - Romano L. Decena
+  venue: ETECOM
+  year: 2025
+  category: multimodal-search
+  url: https://doi.org/10.1109/etecom66111.2025.11319126
+  doi: 10.1109/etecom66111.2025.11319126
+  added: '2026-12-21'

@@ -14,6 +14,7 @@
 - a survey on patent analysis from nlp to multimodal ai
 - advancing patent law with generative ai human in the loop systems for ai assisted drafting prior art search and multimodal ip protection
 - ai assisted interpretation of markush structures in pharmaceutical patents a review of emerging tools datasets and challenges
+- ai curated full historical uspto patent information 1790 1975
 - ai generated figures for patent applications requirements challenges and a domain specific approach
 - an architecture for visual patent analysis
 - an outward appearance patent image retrieval approach based on the contour description matrix
@@ -51,6 +52,7 @@
 - design patent image retrieval based on shape and color features
 - design patent image retrieval based on shape features
 - design patent image retrieval system based on semantic classification
+- design patent prior art retrieval grounded in examiner citations
 - design patent retrieval based on gabor wavelet and lbp
 - designclip multimodal learning with clip for design patent understanding
 - detecting figures and part labels in patents competition based development of graphics recognition algorithms
@@ -73,7 +75,9 @@
 - figure detection and part label extraction from patent drawing images
 - flowchart recognition for non textual information retrieval in patent search
 - flowchart recognition in patent information retrieval
+- flowquery ai assisted visual boolean query construction for iterative patent search development
 - focus on lasers and imaging
+- gaseo integrated chemical structure search a unified architecture for molecular structure recognition cross database chemical information retrieval and intent driven dual channel delivery
 - generative ai approach for inventive process visualisation enhancing human ai hybrid understanding and comparing of patents
 - granulometry based detection of junction and end points in patent drawings
 - graph based patent mining for mechanical designs
@@ -82,6 +86,7 @@
 - health monitoring via wearables insights from scientific publications and patents 2015 2024
 - hierarchical multi positive contrastive learning for patent image retrieval
 - how drawings could enhance retrieval in mechanical and device patent searching
+- human contribution machine prior art re drawing patentability and practice in the generative artificial intelligence age
 - image based design patent retrieval with classification and indexing
 - image retrieval for a design patent based on shape features and texture features
 - image retrieval method for design patent based on multi feature fusion
